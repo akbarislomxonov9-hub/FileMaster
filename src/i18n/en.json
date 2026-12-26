@@ -1,0 +1,483 @@
+{
+  "brand": {
+    "name": "FileMaster Pro",
+    "introTagline": "Your Files. One Powerful Workspace.",
+    "tagline": "Your files, organized in one powerful workspace.",
+    "description": "A modern ecosystem designed to open, view, edit, optimize, convert, and manage files across formats."
+  },
+  "common": {
+    "comingSoon": "Coming Soon",
+    "demo": "Demo",
+    "demoNotice": "This data is shown for preview purposes only. Real values will replace it once the backend is connected.",
+    "backendDisconnected": "FastAPI backend not connected",
+    "backendDisconnectedDesc": "This is the Part 1 frontend foundation. File processing and cloud storage modules will be connected in upcoming phases.",
+    "search": "Search",
+    "searchPlaceholder": "Search tool, category, or format (e.g., PDF to JPG)",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "saved": "Saved",
+    "reset": "Reset",
+    "retry": "Retry",
+    "back": "Back",
+    "backHome": "Back to Home",
+    "viewAll": "View All",
+    "openTool": "Open Tool",
+    "openDashboard": "Open Workspace",
+    "loading": "Loading...",
+    "processing": "Processing...",
+    "completed": "Completed",
+    "clearFilters": "Clear Filters",
+    "noResults": "No results found",
+    "addToFavorites": "Add to favorites",
+    "removeFromFavorites": "Remove from favorites",
+    "selectFile": "Select File",
+    "dropFileHere": "Drop your file here or click to browse",
+    "shortcutHint": "Ctrl + K",
+    "allRightsReserved": "© 2026 FileMaster Pro. All rights reserved.",
+    "readOnlyPreview": "Preview Mode"
+  },
+  "nav": {
+    "home": "Home",
+    "tools": "Tools",
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "login": "Login",
+    "getStarted": "Get Started",
+    "dashboard": "Workspace",
+    "logout": "Sign Out"
+  },
+  "sidebar": {
+    "overview": "Overview",
+    "allTools": "All Tools",
+    "myFiles": "My Files",
+    "recentActivity": "Recent Activity",
+    "favorites": "Favorites",
+    "history": "History",
+    "settings": "Settings",
+    "helpCenter": "Help Center",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "theme": {
+    "label": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "uz": "O‘zbekcha",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "hero": {
+    "headline": "Everything You Need for Your Files.",
+    "subheadline": "Convert, edit, restore, organize and manage your files — all in one powerful workspace.",
+    "ctaPrimary": "Explore Tools",
+    "ctaSecondary": "Get Started",
+    "honestNote": "Part 1: Platform architecture, design system, and navigation foundation. Processing modules roll out sequentially."
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "subtitle": "Open the most frequently needed file modules in one click."
+  },
+  "tools": {
+    "title": "All Tools Catalog",
+    "subtitle": "14 planned modules unified in a single workspace. Filter by category or search by format.",
+    "filters": {
+      "all": "All Tools",
+      "popular": "Popular",
+      "recent": "Recently Used",
+      "image": "Image Tools",
+      "pdf": "PDF Tools",
+      "conversion": "File Conversion",
+      "editing": "File Editing",
+      "ocr": "OCR & Text",
+      "archive": "Archive Tools",
+      "management": "File Management"
+    },
+    "items": {
+      "universalConverter": {
+        "name": "Universal Converter",
+        "short": "Convert between supported document, image, and media formats.",
+        "long": "Core module for format detection, compatibility validation, and safe conversion once the backend is connected."
+      },
+      "universalViewer": {
+        "name": "Universal File Viewer",
+        "short": "Inspect PDF, documents, images, spreadsheets, and archives in-browser.",
+        "long": "Quick preview interface for common file formats without installing desktop utilities."
+      },
+      "imageStudio": {
+        "name": "Image Studio",
+        "short": "Crop, tune colors, rotate, and adjust raster images cleanly.",
+        "long": "Visual editor foundation for PNG, JPG, WEBP, and related formats with clean export controls."
+      },
+      "smartCutout": {
+        "name": "Smart Object Cutout",
+        "short": "Isolate foreground subjects and export transparent PNGs.",
+        "long": "Background removal module for product shots and portraits (runs when the backend engine is connected)."
+      },
+      "smartResizeBlur": {
+        "name": "Smart Resize & Blur Background",
+        "short": "Resize accurately while filling canvas margins with soft blur.",
+        "long": "Adapt image dimensions and aspect ratios for presentations or social layouts without harsh cropping."
+      },
+      "smartRestore": {
+        "name": "Smart Image Restore",
+        "short": "Denoise, sharpen, and clean up older or soft photographs.",
+        "long": "Dedicated restoration workflow foundation for low-light or compressed images."
+      },
+      "pdfStudio": {
+        "name": "PDF Studio",
+        "short": "Merge, split, reorder pages, and prepare PDF documents.",
+        "long": "Daily PDF workspace for page rotation, extraction, merging, and format export."
+      },
+      "svgStudio": {
+        "name": "SVG Studio",
+        "short": "Inspect, clean, and optimize vector artwork.",
+        "long": "Minify SVG markup, check viewBox geometry, and prepare vector files for web or print."
+      },
+      "smartOcr": {
+        "name": "Smart OCR",
+        "short": "Extract editable text from images and scanned PDFs.",
+        "long": "Optical character recognition workflow designed to copy or export recognized text as TXT."
+      },
+      "archiveStudio": {
+        "name": "Archive Studio",
+        "short": "Create, inspect, and extract ZIP, 7Z, TAR, and GZ archives.",
+        "long": "Browse archive contents and package files cleanly within a single workspace."
+      },
+      "fileInspector": {
+        "name": "File Inspector",
+        "short": "Inspect MIME types, size, structure, and file hashes.",
+        "long": "Technical inspection module to verify real file signatures and properties."
+      },
+      "metadataEditor": {
+        "name": "Metadata Editor",
+        "short": "View, edit, or strip EXIF and document tags.",
+        "long": "Manage embedded metadata before publishing or sharing files externally."
+      },
+      "batchProcessing": {
+        "name": "Batch Processing",
+        "short": "Queue and process multiple files in one workflow.",
+        "long": "Structured queue manager for applying consistent actions across dozens of files."
+      },
+      "fileCompressor": {
+        "name": "File Compressor",
+        "short": "Reduce file sizes while preserving practical quality.",
+        "long": "Optimize documents, images, and archives for faster sharing and cleaner storage."
+      },
+      "fontDetector": {
+        "name": "Font Detector",
+        "short": "Inspect embedded font names directly inside PDF documents.",
+        "long": "Technical inspection of fonts referenced in PDFs, with honest limitations stated for raster images."
+      },
+      "colorPicker": {
+        "name": "Color Picker",
+        "short": "Image eyedropper, HEX/RGB/HSL, palette, and WCAG contrast.",
+        "long": "Pick pixels from any image, copy HEX/RGB/HSL values, build palettes, and verify contrast ratios."
+      }
+    },
+    "workspace": {
+      "plannedNoticeTitle": "This module will activate in a future phase",
+      "plannedNoticeBody": "Part 1 delivers the interface layout, upload queue UI, and navigation shell. No fake conversion outputs are generated.",
+      "supportedFormats": "Supported Formats",
+      "uploadQueueTitle": "Upload Queue (UI preview)",
+      "uploadQueueHint": "Selecting a file demonstrates the live upload progress UI. Files stay local and are not sent to any server.",
+      "simulateButtonLabel": "Test Queue UI",
+      "privacyTitle": "Security & Privacy",
+      "privacyText": "File processing and automatic deletion rules will be enforced server-side when the Python FastAPI backend connects.",
+      "maxSizeLabel": "Max File Size (planned)",
+      "maxSizeValue": "Defined when backend connects",
+      "statusLabel": "Module Status",
+      "statusValue": "Interface Ready · Coming Soon",
+      "emptyQueue": "No files queued yet.",
+      "demoErrorButton": "Preview Error State",
+      "unsupportedToast": "Unsupported file format",
+      "unsupportedToastDesc": "The selected file extension is not listed for this module.",
+      "fileReadyToast": "File inspected locally",
+      "fileReadyToastDesc": "Local UI queue check completed — nothing was uploaded to a server.",
+      "cancelled": "Cancelled",
+      "readyLocal": "Checked locally",
+      "uploading": "Uploading"
+    }
+  },
+  "features": {
+    "title": "Why FileMaster Pro",
+    "subtitle": "A structured, calm workspace built for everyday file operations.",
+    "items": [
+      {
+        "title": "All-in-One Workspace",
+        "description": "Conversion, editing, viewing, and archiving brought under one unified navigation."
+      },
+      {
+        "title": "Fast Processing UI",
+        "description": "Lightweight components, lazy loading, and instant debounced tool search."
+      },
+      {
+        "title": "Batch Operations",
+        "description": "Architecture prepared to orchestrate queued multi-file jobs cleanly."
+      },
+      {
+        "title": "Secure File Handling",
+        "description": "Validation and automatic deletion policies will be enforced on the backend."
+      },
+      {
+        "title": "Cross-Platform Access",
+        "description": "Consistent responsive layouts from 300px phones up to 1920px displays."
+      },
+      {
+        "title": "Simple Interface",
+        "description": "Minimal visual noise with plain, predictable labels for every action."
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Three straightforward steps from upload to download.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Upload your file",
+        "description": "Select a file from your device or drop it into the workspace."
+      },
+      {
+        "number": "02",
+        "title": "Choose your tool",
+        "description": "Pick the module and options matching your format and goal."
+      },
+      {
+        "number": "03",
+        "title": "Download your result",
+        "description": "Save your processed file once backend processing completes."
+      }
+    ]
+  },
+  "formats": {
+    "title": "Supported Formats",
+    "subtitle": "Planned file formats organized by category.",
+    "disclaimer": "Note: not every format converts directly to every other format. Exact conversion pairs will be enabled per backend module.",
+    "groups": {
+      "image": "Image",
+      "documents": "Documents",
+      "spreadsheets": "Spreadsheets",
+      "presentations": "Presentations",
+      "audio": "Audio",
+      "video": "Video",
+      "archives": "Archives"
+    },
+    "notes": {
+      "image": "Viewing, resizing, compression, and compatible format conversion.",
+      "documents": "Viewing, text extraction, and PDF operations.",
+      "spreadsheets": "Inspection and tabular format exports.",
+      "presentations": "Slide previews and PDF export.",
+      "audio": "Format inspection and metadata management.",
+      "video": "Metadata inspection and compression modules.",
+      "archives": "Archive inspection, extraction, and packaging."
+    }
+  },
+  "pricing": {
+    "title": "100% Free & Open Platform",
+    "subtitle": "No paid subscriptions, no Pro tiers, no credits, no daily limits, and no watermarks.",
+    "billingNotice": "Every tool runs free for every user using open-source libraries and local-first processing.",
+    "perMonth": "/ free forever",
+    "recommended": "100% Free",
+    "selectPlan": "Explore Tools",
+    "modalTitle": "Completely Free Platform",
+    "modalBody": "FileMaster Pro has no subscriptions, credits, or watermarks. Every module is freely available.",
+    "plans": [
+      {
+        "id": "free",
+        "name": "All Tools — $0",
+        "price": "$0",
+        "audience": "Unlocked for every user",
+        "features": [
+          "PDF Studio, SVG Studio, Smart OCR & Archive Studio",
+          "Universal File Converter & Universal File Viewer",
+          "No watermarks, no credits, no daily usage caps",
+          "Local browser-first processing & 3 languages"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Clear answers about FileMaster Pro and the current foundation phase.",
+    "items": [
+      {
+        "q": "What is FileMaster Pro?",
+        "a": "A unified web platform designed to open, view, edit, convert, optimize, and organize files across formats."
+      },
+      {
+        "q": "Which file formats are supported?",
+        "a": "Images, documents, spreadsheets, presentations, audio, video, and archives are planned. Direct conversion pairs depend on each backend module."
+      },
+      {
+        "q": "Are my files stored securely?",
+        "a": "Server-side storage and security enforcement will be implemented with the Python FastAPI backend. In Part 1, no files leave your browser."
+      },
+      {
+        "q": "Are files deleted automatically?",
+        "a": "The planned backend architecture includes automatic scheduled deletion of temporary processing files."
+      },
+      {
+        "q": "Can I upload large files?",
+        "a": "Maximum upload limits will be configured once backend infrastructure and billing tiers are deployed."
+      },
+      {
+        "q": "Can I use the platform for free?",
+        "a": "Yes, a Free tier is planned for essential everyday file workflows."
+      },
+      {
+        "q": "Will it work with a Telegram bot?",
+        "a": "Yes, the future Telegram bot is planned to connect directly to the same FastAPI backend."
+      }
+    ]
+  },
+  "footer": {
+    "product": "Product",
+    "tools": "Tools",
+    "resources": "Resources",
+    "support": "Support",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "telegramPlaceholder": "Telegram Bot (coming soon)"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "welcomeSub": "Workspace overview and quick access to planned modules.",
+    "quickActionsTitle": "Quick Actions",
+    "recentFilesTitle": "Recent Files",
+    "recentlyUsedTitle": "Recently Used Tools",
+    "storageTitle": "Storage Overview",
+    "activityTitle": "Activity Summary",
+    "noRecentTools": "No tools opened yet. Select any module below to explore its workspace.",
+    "storageDemoNote": "Demo preview — real quota appears once backend is connected.",
+    "activityDemoNote": "Demo entries — live metrics are not collected yet.",
+    "columns": {
+      "name": "File Name",
+      "format": "Format",
+      "size": "Size",
+      "modified": "Modified",
+      "action": "Action"
+    },
+    "skeletonPreview": "Preview Skeleton Loading"
+  },
+  "auth": {
+    "loginTitle": "Sign in to FileMaster Pro",
+    "loginSubtitle": "Backend authentication is not connected yet. Continue with a local demo session to explore the dashboard.",
+    "emailLabel": "Email address",
+    "nameLabel": "Your name",
+    "continueDemo": "Enter Demo Workspace",
+    "demoBadge": "Demo session",
+    "loggedInToast": "Demo workspace opened",
+    "loggedOutToast": "Signed out"
+  },
+  "pages": {
+    "myFiles": {
+      "title": "My Files",
+      "subtitle": "Preview records shown below. Real personal files will sync after backend integration.",
+      "emptyTitle": "No files found",
+      "emptyDesc": "No preview files match your current search filter."
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "subtitle": "Recently opened tools and local preview events."
+    },
+    "favorites": {
+      "title": "Favorites",
+      "subtitle": "Quick access to pinned tools and files.",
+      "emptyTitle": "No favorites saved yet",
+      "emptyDesc": "Click the star icon on any tool card to pin it here."
+    },
+    "history": {
+      "title": "History",
+      "subtitle": "Local record of opened tools and queue checks.",
+      "clearButton": "Clear History"
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage theme, language, and motion preferences.",
+      "appearance": "Appearance & Theme",
+      "language": "Interface Language",
+      "accessibility": "Accessibility & Motion",
+      "reduceMotion": "Reduce motion",
+      "reduceMotionDesc": "Minimize transitions and decorative motion for comfort.",
+      "backendSection": "Backend Connection Status",
+      "backendUrl": "API Base URL (VITE_API_BASE_URL)",
+      "notConfigured": "Not configured (local demo mode)",
+      "replayIntro": "Replay Intro Animation"
+    },
+    "about": {
+      "title": "About FileMaster Pro",
+      "subtitle": "A modern platform foundation designed to bring calm clarity to everyday file workflows.",
+      "body1": "FileMaster Pro is architected not as a single-purpose converter, but as a unified workspace for documents, images, vector graphics, and archives.",
+      "body2": "Part 1 delivers the modular frontend codebase, trilingual localization, dark and light themes, and an API service layer ready for FastAPI.",
+      "roadmapTitle": "Roadmap",
+      "roadmap": [
+        "Part 1: Design system, navigation, loading system, and core pages (done)",
+        "Part 2: Universal converter and file viewer",
+        "Part 3: Image studio, background cutout, and restoration",
+        "Part 4: PDF, SVG, OCR, and archive modules",
+        "Part 5: FastAPI backend, authentication, and Telegram bot"
+      ]
+    },
+    "help": {
+      "title": "Help Center",
+      "subtitle": "Platform guidance, privacy notices, and interactive UI state previews.",
+      "errorShowcaseTitle": "Error & Empty State Previews",
+      "errorShowcaseDesc": "Use the controls below to inspect every prepared system state.",
+      "states": {
+        "empty": "Empty State",
+        "noResults": "No Search Results",
+        "network": "Network Error",
+        "server": "500 Server Error",
+        "unsupported": "Unsupported File",
+        "uploadFailed": "Upload Failed",
+        "sessionExpired": "Session Expired"
+      }
+    },
+    "legal": {
+      "privacyTitle": "Privacy Policy",
+      "privacyBody": "In this Part 1 frontend build, selected files never leave your browser. Preferences like language and theme are stored locally in localStorage. Full server-side privacy and automatic deletion rules will accompany backend integration.",
+      "termsTitle": "Terms of Service",
+      "termsBody": "This platform is currently in development (Part 1 frontend foundation). Planned processing modules roll out sequentially. Billing and live server processing are not yet active.",
+      "contactTitle": "Contact",
+      "contactBody": "Send questions or feedback using the form below (demo mode — messages are not sent to a server).",
+      "contactName": "Name",
+      "contactEmail": "Email",
+      "contactMessage": "Message",
+      "contactSend": "Send Message",
+      "contactSent": "Form validated (demo mode — backend not connected)"
+    }
+  },
+  "errors": {
+    "notFoundTitle": "Page Not Found (404)",
+    "notFoundDesc": "The page you are looking for does not exist or has been moved.",
+    "serverTitle": "Server Error (500)",
+    "serverDesc": "Something went wrong while handling the request. Please try again later.",
+    "networkTitle": "Network Error",
+    "networkDesc": "Check your internet connection and try again.",
+    "emptyTitle": "Nothing here yet",
+    "emptyDesc": "Items will appear here once files or activities are added.",
+    "noSearchTitle": "No Search Results",
+    "noSearchDesc": "Try searching with a different keyword or file format.",
+    "unsupportedTitle": "Unsupported File Format",
+    "unsupportedDesc": "Please choose a file matching one of the supported formats for this module.",
+    "uploadFailedTitle": "Upload Failed",
+    "uploadFailedDesc": "The upload could not finish. Please select the file and retry.",
+    "sessionExpiredTitle": "Session Expired",
+    "sessionExpiredDesc": "Please sign in again to continue working."
+  },
+  "searchModal": {
+    "hintNavigate": "Navigate",
+    "hintOpen": "Open",
+    "hintClose": "Close",
+    "categories": "Tools",
+    "noMatch": "No matching tools found"
+  }
+}

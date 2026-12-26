@@ -1,0 +1,483 @@
+{
+  "brand": {
+    "name": "FileMaster Pro",
+    "introTagline": "Your Files. One Powerful Workspace.",
+    "tagline": "Barcha fayllaringiz uchun yagona kuchli platforma.",
+    "description": "Turli formatdagi fayllarni ochish, ko‘rish, tahrirlash, optimallashtirish va tartibga solish uchun mo‘ljallangan zamonaviy ekotizim."
+  },
+  "common": {
+    "comingSoon": "Tez kunda",
+    "demo": "Demo",
+    "demoNotice": "Bu ma'lumotlar namoyish (demo) uchun ko‘rsatilmoqda. Backend ulangach haqiqiy qiymatlar bilan almashtiriladi.",
+    "backendDisconnected": "FastAPI backend ulanmagan",
+    "backendDisconnectedDesc": "Hozircha platformaning 1-bosqich frontend asosi ishlamoqda. Fayl qayta ishlash va saqlash modullari keyingi bosqichlarda ulanadi.",
+    "search": "Qidirish",
+    "searchPlaceholder": "Vosita, kategoriya yoki format qidiring (masalan: PDF to JPG)",
+    "close": "Yopish",
+    "cancel": "Bekor qilish",
+    "confirm": "Tasdiqlash",
+    "save": "Saqlash",
+    "saved": "Saqlandi",
+    "reset": "Qayta tiklash",
+    "retry": "Qayta urinish",
+    "back": "Orqaga",
+    "backHome": "Bosh sahifaga qaytish",
+    "viewAll": "Barchasini ko‘rish",
+    "openTool": "Vositani ochish",
+    "openDashboard": "Kabinetga o‘tish",
+    "loading": "Yuklanmoqda...",
+    "processing": "Qayta ishlanmoqda...",
+    "completed": "Yakunlandi",
+    "clearFilters": "Filtrlarni tozalash",
+    "noResults": "Hech narsa topilmadi",
+    "addToFavorites": "Sevimlilarga qo‘shish",
+    "removeFromFavorites": "Sevimlilardan olib tashlash",
+    "selectFile": "Fayl tanlash",
+    "dropFileHere": "Faylni bu yerga tashlang yoki tanlash uchun bosing",
+    "shortcutHint": "Ctrl + K",
+    "allRightsReserved": "© 2026 FileMaster Pro. Barcha huquqlar himoyalangan.",
+    "readOnlyPreview": "Namoyish rejimi"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "tools": "Vositalar",
+    "features": "Imkoniyatlar",
+    "pricing": "Tariflar",
+    "about": "Biz haqimizda",
+    "login": "Kirish",
+    "getStarted": "Boshlash",
+    "dashboard": "Ish maydoni",
+    "logout": "Chiqish"
+  },
+  "sidebar": {
+    "overview": "Umumiy ko‘rinish",
+    "allTools": "Barcha vositalar",
+    "myFiles": "Mening fayllarim",
+    "recentActivity": "So‘nggi faoliyat",
+    "favorites": "Sevimlilar",
+    "history": "Tarix",
+    "settings": "Sozlamalar",
+    "helpCenter": "Yordam markazi",
+    "collapse": "Panelni yig‘ish",
+    "expand": "Panelni kengaytirish"
+  },
+  "theme": {
+    "label": "Mavzu",
+    "dark": "Qorong‘i",
+    "light": "Yorug‘",
+    "system": "Tizim"
+  },
+  "language": {
+    "label": "Til",
+    "uz": "O‘zbekcha",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "hero": {
+    "headline": "Fayllaringiz bilan ishlash uchun kerakli hamma narsa.",
+    "subheadline": "Fayllarni konvertatsiya qilish, tahrirlash, tiklash, tartibga solish va boshqarish — barchasi bitta zamonaviy va tezkor platformada.",
+    "ctaPrimary": "Vositalarni ko‘rish",
+    "ctaSecondary": "Boshlash",
+    "honestNote": "1-bosqich: Platforma arxitekturasi, dizayn tizimi va navigatsiya asosi. Modullar navbatma-navbat ishga tushiriladi."
+  },
+  "quickActions": {
+    "title": "Tezkor amallar",
+    "subtitle": "Eng ko‘p kerak bo‘ladigan fayl modullarini bir bosish bilan oching."
+  },
+  "tools": {
+    "title": "Barcha vositalar katalogi",
+    "subtitle": "14 ta rejalashtirilgan modul bitta yagona ish maydonida. Kategoriya yoki format bo‘yicha qidiring.",
+    "filters": {
+      "all": "Barchasi",
+      "popular": "Ommabop",
+      "recent": "So‘nggi ishlatilgan",
+      "image": "Rasm vositalari",
+      "pdf": "PDF vositalari",
+      "conversion": "Konvertatsiya",
+      "editing": "Tahrirlash",
+      "ocr": "OCR va matn",
+      "archive": "Arxiv vositalari",
+      "management": "Boshqaruv"
+    },
+    "items": {
+      "universalConverter": {
+        "name": "Universal konvertor",
+        "short": "Turli hujjat, rasm va media formatlarini o‘zgartirish moduli.",
+        "long": "Fayl formatlarini aniqlash, mos juftliklarni tekshirish va backend ulanganda xavfsiz konvertatsiyani bajarish uchun mo‘ljallangan asosiy modul."
+      },
+      "universalViewer": {
+        "name": "Universal fayl ko‘ruvchi",
+        "short": "PDF, hujjat, rasm, jadval va arxivlarni brauzerda ko‘rish.",
+        "long": "Alohida dastur o‘rnatmasdan keng tarqalgan fayl turlarini tezda ochish va sahifalab ko‘rib chiqish interfeysi."
+      },
+      "imageStudio": {
+        "name": "Rasm studiyasi",
+        "short": "Kesish, rang sozlash, aylantirish va rasm bilan ishlash.",
+        "long": "PNG, JPG, WEBP va boshqa tasvirlarni sifatli tahrirlash va eksport qilish uchun yagona vizual muharrir asosi."
+      },
+      "smartCutout": {
+        "name": "Aqlli fon olib tashlash",
+        "short": "Obyektni fondan ajratish va shaffof PNG yaratish.",
+        "long": "Mahsulot rasmlari va portretlarning orqa fonini aniqlik bilan tozalash moduli (backend xizmati ulanganda ishlaydi)."
+      },
+      "smartResizeBlur": {
+        "name": "O‘lcham va xira fon",
+        "short": "Aniq o‘lchamga moslashtirish va fonni yumshoq xiralashtirish.",
+        "long": "Ijtimoiy tarmoqlar va taqdimotlar uchun rasm nisbatlarini saqlagan holda moslashtirish vositasi."
+      },
+      "smartRestore": {
+        "name": "Rasmni tiklash",
+        "short": "Eski yoki xira rasmlarni tiniqlashtirish va shovqinni kamaytirish.",
+        "long": "Kam yorug‘likdagi yoki past sifatli kadrlarni qayta ishlash va sifatini yaxshilash moduli."
+      },
+      "pdfStudio": {
+        "name": "PDF studiyasi",
+        "short": "Birlashtirish, bo‘lish, sahifalarni tartiblash va tahrirlash.",
+        "long": "PDF hujjatlar bilan kundalik ishlash: sahifa aylantirish, ajratish, birlashtirish va eksport jarayonlarini boshqarish."
+      },
+      "svgStudio": {
+        "name": "SVG studiyasi",
+        "short": "Vektor grafikalarni ko‘rish, tozalash va optimallashtirish.",
+        "long": "SVG kodini ixchamlashtirish, o‘lchamlarini tekshirish va rastr formatlarga tayyorlash moduli."
+      },
+      "smartOcr": {
+        "name": "Aqlli OCR (matn ajratish)",
+        "short": "Rasm va skanerlangan PDF fayllardan matnni ajratib olish.",
+        "long": "Hujjat fotosuratlari va PDF sahifalaridagi matnni tanib olish va TXT sifatida nusxalash moduli."
+      },
+      "archiveStudio": {
+        "name": "Arxiv studiyasi",
+        "short": "ZIP, 7Z, TAR va GZ arxivlarini yaratish va ochish.",
+        "long": "Bir nechta fayllarni tartiblab arxivlash va arxiv ichidagi tarkibni oldindan ko‘rish interfeysi."
+      },
+      "fileInspector": {
+        "name": "Fayl inspektori",
+        "short": "MIME turi, hajmi, tuzilmasi va xesh qiymatlarini tekshirish.",
+        "long": "Fayl xavfsizligi va haqiqiy formatini chuqurroq tahlil qilish uchun texnik inspeksiya vositasi."
+      },
+      "metadataEditor": {
+        "name": "Metadata muharriri",
+        "short": "EXIF va hujjat teglarini ko‘rish, tahrirlash yoki tozalash.",
+        "long": "Rasm va hujjatlarni ulashishdan oldin shaxsiy metama'lumotlarni boshqarish moduli."
+      },
+      "batchProcessing": {
+        "name": "Ommaviy qayta ishlash",
+        "short": "Ko‘p fayllarni bir vaqtning o‘zida navbatga qo‘yib ishlash.",
+        "long": "Bir xil operatsiyani o‘nlab fayllarga tartibli navbat orqali qo‘llash uchun boshqaruv paneli."
+      },
+      "fileCompressor": {
+        "name": "Fayl siqish",
+        "short": "Sifatni saqlagan holda fayl hajmini kamaytirish.",
+        "long": "Yuborish va saqlash qulay bo‘lishi uchun hujjat, rasm va arxivlar hajmini optimallashtirish moduli."
+      },
+      "fontDetector": {
+        "name": "Shrift aniqlagich",
+        "short": "PDF fayl ichidagi o‘rnatilgan shrift nomlarini aniqlash.",
+        "long": "PDF hujjatlarida ishlatilgan fontlarni texnik jihatdan tekshirish vositasi. Rasmlar uchun taxminiy cheklovlar aniq ko‘rsatiladi."
+      },
+      "colorPicker": {
+        "name": "Rang tanlagich",
+        "short": "Rasmdan rang olish, HEX/RGB/HSL, palitra va kontrast.",
+        "long": "Eyedropper, rang nusxalash, avtomatik palitra chiqarish va WCAG kontrast tekshirish vositasi."
+      }
+    },
+    "workspace": {
+      "plannedNoticeTitle": "Ushbu modul keyingi bosqichda faollashadi",
+      "plannedNoticeBody": "Hozirgi 1-bosqichda faqat interfeys tuzilmasi, yuklash navbati va navigatsiya tayyorlangan. Hech qanday soxta konvertatsiya natijasi yaratilmaydi.",
+      "supportedFormats": "Qo‘llab-quvvatlanadigan formatlar",
+      "uploadQueueTitle": "Yuklash navbati (frontend ko‘rinishi)",
+      "uploadQueueHint": "Fayl tanlaganingizda haqiqiy progress jarayonining interfeys holati namoyish etiladi. Fayl serverga yuborilmaydi.",
+      "simulateButtonLabel": "Navbatni tekshirish",
+      "privacyTitle": "Xavfsizlik va maxfiylik",
+      "privacyText": "Fayllarni qayta ishlash va avtomatik o‘chirish qoidalari Python FastAPI backend ulanganda server tomonida amalga oshiriladi.",
+      "maxSizeLabel": "Maksimal hajm (reja)",
+      "maxSizeValue": "Backend ulangach belgilanadi",
+      "statusLabel": "Modul holati",
+      "statusValue": "Interfeys tayyor · Tez kunda",
+      "emptyQueue": "Hozircha yuklangan fayl yo‘q.",
+      "demoErrorButton": "Xatolik holatini ko‘rish",
+      "unsupportedToast": "Qo‘llab-quvvatlanmaydigan format",
+      "unsupportedToastDesc": "Tanlangan fayl formati ushbu modul ro‘yxatida mavjud emas.",
+      "fileReadyToast": "Fayl ko‘rib chiqishga tayyor",
+      "fileReadyToastDesc": "Faqat lokal interfeys tekshiruvi bajarildi — serverga yuborilmadi.",
+      "cancelled": "Bekor qilindi",
+      "readyLocal": "Mahalliy tekshirildi",
+      "uploading": "Yuklanmoqda"
+    }
+  },
+  "features": {
+    "title": "Nima uchun FileMaster Pro",
+    "subtitle": "Har kuni turli fayllar bilan ishlaydigan foydalanuvchilar uchun tartibli va tushunarli ish muhiti.",
+    "items": [
+      {
+        "title": "Yagona ish maydoni",
+        "description": "Konvertatsiya, tahrirlash, ko‘rish va arxivlash vositalari bitta navigatsiya ostida jamlanadi."
+      },
+      {
+        "title": "Tezkor interfeys",
+        "description": "Yengil komponentlar, kechiktirilgan yuklash va tezkor qidiruv bilan silliq foydalanish."
+      },
+      {
+        "title": "Ommaviy jarayonlar",
+        "description": "Bir nechta faylni navbat asosida boshqarishga tayyor arxitektura."
+      },
+      {
+        "title": "Xavfsiz yondashuv",
+        "description": "Fayllar bilan ishlash qoidalari va avtomatik tozalash siyosati backend bosqichida joriy etiladi."
+      },
+      {
+        "title": "Barcha qurilmalarga mos",
+        "description": "Kichik telefondan tortib katta monitorlargacha qulay va barqaror joylashuv."
+      },
+      {
+        "title": "Sodda va aniq boshqaruv",
+        "description": "Ortiqcha bezaklarsiz, har bir amal aniq nomlangan professional ko‘rinish."
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "Qanday ishlaydi",
+    "subtitle": "Oddiy va tushunarli uch bosqichli jarayon.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Faylni yuklang",
+        "description": "Kerakli faylni tanlang yoki ish maydoniga sudrab tashlang."
+      },
+      {
+        "number": "02",
+        "title": "Vositani tanlang",
+        "description": "Format va maqsadingizga mos modul hamda parametrlarni belgilang."
+      },
+      {
+        "number": "03",
+        "title": "Natijani yuklab oling",
+        "description": "Backend ishlovi yakunlangach tayyor faylni xavfsiz yuklab oling."
+      }
+    ]
+  },
+  "formats": {
+    "title": "Qo‘llab-quvvatlanadigan formatlar",
+    "subtitle": "Rejalashtirilgan formatlar toifalar bo‘yicha ajratilgan.",
+    "disclaimer": "Izoh: hamma formatlar bir-biriga to‘g‘ridan-to‘g‘ri konvertatsiya qilinmaydi. Aniq juftliklar tegishli backend moduli ulanganda belgilanadi.",
+    "groups": {
+      "image": "Rasmlar",
+      "documents": "Hujjatlar",
+      "spreadsheets": "Jadvallar",
+      "presentations": "Taqdimotlar",
+      "audio": "Audio",
+      "video": "Video",
+      "archives": "Arxivlar"
+    },
+    "notes": {
+      "image": "Ko‘rish, o‘lcham o‘zgartirish, siqish va mos konvertatsiya.",
+      "documents": "Ko‘rish, matn ajratish va PDF operatsiyalari.",
+      "spreadsheets": "Ko‘rish va ma'lumot formatlariga eksport.",
+      "presentations": "Slaydlarni ko‘rish va PDF ko‘rinishga o‘tkazish.",
+      "audio": "Format tekshiruvi va metadata bilan ishlash.",
+      "video": "Metadata va siqish modullari orqali ishlash.",
+      "archives": "Arxiv ichini ko‘rish, ochish va jamlash."
+    }
+  },
+  "pricing": {
+    "title": "100% bepul va ochiq platforma",
+    "subtitle": "Hech qanday pullik obuna, Pro tarif, kredit, kunlik cheklov yoki suv belgisi (watermark) yo‘q.",
+    "billingNotice": "Barcha vositalar ochiq kodli kutubxonalar asosida barcha foydalanuvchilar uchun mutlaqo bepul ishlaydi.",
+    "perMonth": "/ doimo bepul",
+    "recommended": "100% Bepul",
+    "selectPlan": "Vositalarni ochish",
+    "modalTitle": "Mutlaqo bepul platforma",
+    "modalBody": "FileMaster Pro'da pullik obuna, token yoki watermark mavjud emas. Barcha modullardan cheklovsiz foydalanishingiz mumkin.",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Barcha vositalar — $0",
+        "price": "$0",
+        "audience": "Hamma foydalanuvchilar uchun to‘liq ochiq",
+        "features": [
+          "PDF Studio, SVG Studio, Smart OCR va Archive Studio",
+          "Universal File Converter va Universal File Viewer",
+          "Watermark yo‘q, kredit yo‘q, kunlik limit yo‘q",
+          "Lokal brauzerda qayta ishlash va 3 til"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Ko‘p beriladigan savollar",
+    "subtitle": "Platforma imkoniyatlari va joriy bosqich haqida qisqa javoblar.",
+    "items": [
+      {
+        "q": "FileMaster Pro nima?",
+        "a": "Bu turli formatdagi fayllarni ochish, ko‘rish, tahrirlash, konvertatsiya qilish va tartibga solish uchun mo‘ljallangan yagona veb-platforma."
+      },
+      {
+        "q": "Qaysi fayl formatlari qo‘llab-quvvatlanadi?",
+        "a": "Rasm, hujjat, jadval, taqdimot, audio, video va arxiv formatlari rejalashtirilgan. To‘g‘ridan-to‘g‘ri konvertatsiya juftliklari har bir modul ulanganda alohida belgilanadi."
+      },
+      {
+        "q": "Fayllar xavfsiz saqlanadimi?",
+        "a": "Haqiqiy fayl saqlash va xavfsizlik choralari Python FastAPI backend bosqichida joriy etiladi. Hozirgi 1-bosqichda fayllaringiz serverga yuborilmaydi."
+      },
+      {
+        "q": "Fayllar avtomatik o‘chiriladimi?",
+        "a": "Backend arxitekturasida vaqtinchalik fayllarni belgilangan muddatdan keyin avtomatik o‘chirish qoidasi ko‘zda tutilgan."
+      },
+      {
+        "q": "Katta fayllarni yuklash mumkinmi?",
+        "a": "Maksimal fayl hajmi backend infratuzilmasi va tanlangan tarif asosida keyingi bosqichlarda belgilanadi."
+      },
+      {
+        "q": "Platformadan bepul foydalanish mumkinmi?",
+        "a": "Kundalik asosiy amallar uchun bepul (Free) tarif rejalashtirilgan."
+      },
+      {
+        "q": "Telegram bot bilan ishlaydimi?",
+        "a": "Ha, keyingi bosqichlarda Telegram bot ham aynan shu FastAPI backend orqali ulanishi rejalashtirilgan."
+      }
+    ]
+  },
+  "footer": {
+    "product": "Mahsulot",
+    "tools": "Vositalar",
+    "resources": "Resurslar",
+    "support": "Qo‘llab-quvvatlash",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "contact": "Bog‘lanish",
+    "telegramPlaceholder": "Telegram bot (tez kunda)"
+  },
+  "dashboard": {
+    "welcome": "Xush kelibsiz",
+    "welcomeSub": "Ish maydoningiz holati va tezkor modullar.",
+    "quickActionsTitle": "Tezkor amallar",
+    "recentFilesTitle": "So‘nggi fayllar",
+    "recentlyUsedTitle": "Yaqinda ochilgan vositalar",
+    "storageTitle": "Xotira ko‘rinishi",
+    "activityTitle": "Faoliyat xulosasi",
+    "noRecentTools": "Hali birorta vosita ochilmagan. Boshlash uchun istalgan modulni tanlang.",
+    "storageDemoNote": "Demo ko‘rinish — backend ulangach haqiqiy kvota ko‘rsatiladi.",
+    "activityDemoNote": "Demo ro‘yxat — real statistik ma'lumotlar hali yig‘ilmayapti.",
+    "columns": {
+      "name": "Fayl nomi",
+      "format": "Format",
+      "size": "Hajm",
+      "modified": "O‘zgartirilgan",
+      "action": "Amal"
+    },
+    "skeletonPreview": "Yuklanish skeletini ko‘rish"
+  },
+  "auth": {
+    "loginTitle": "FileMaster Pro ga kirish",
+    "loginSubtitle": "Hozircha backend autentifikatsiyasi ulanmagan. Ish maydonini ko‘rish uchun namoyish (demo) sessiyasidan foydalaning.",
+    "emailLabel": "Elektron pochta",
+    "nameLabel": "Ismingiz",
+    "continueDemo": "Demo kabinetga kirish",
+    "demoBadge": "Demo sessiya",
+    "loggedInToast": "Demo kabinet ochildi",
+    "loggedOutToast": "Sessiyadan chiqildi"
+  },
+  "pages": {
+    "myFiles": {
+      "title": "Mening fayllarim",
+      "subtitle": "Hozircha demo yozuvlar ko‘rsatilmoqda. Backend ulanganda shaxsiy fayllar shu yerda saqlanadi.",
+      "emptyTitle": "Fayllar ro‘yxati bo‘sh",
+      "emptyDesc": "Qidiruv natijasiga mos fayl topilmadi."
+    },
+    "recentActivity": {
+      "title": "So‘nggi faoliyat",
+      "subtitle": "Oxirgi ko‘rilgan vositalar va namoyish jarayonlari."
+    },
+    "favorites": {
+      "title": "Sevimlilar",
+      "subtitle": "Tez ochish uchun saqlab qo‘yilgan vositalar va fayllar.",
+      "emptyTitle": "Hali sevimlilar qo‘shilmagan",
+      "emptyDesc": "Istalgan vosita kartasidagi yulduzcha belgisini bosib saqlab qo‘yishingiz mumkin."
+    },
+    "history": {
+      "title": "Tarix",
+      "subtitle": "Ishlatilgan vositalar va namoyish amallari tarixi.",
+      "clearButton": "Tarixni tozalash"
+    },
+    "settings": {
+      "title": "Sozlamalar",
+      "subtitle": "Interfeys mavzusi, til va harakat qulayliklarini boshqaring.",
+      "appearance": "Ko‘rinish va mavzu",
+      "language": "Interfeys tili",
+      "accessibility": "Qulaylik va animatsiya",
+      "reduceMotion": "Animatsiyalarni kamaytirish",
+      "reduceMotionDesc": "Harakatga sezgir foydalanuvchilar uchun silliq va sokin o‘tishlar.",
+      "backendSection": "Backend ulanish holati",
+      "backendUrl": "API manzili (VITE_API_BASE_URL)",
+      "notConfigured": "Belgilanmagan (lokal demo rejim)",
+      "replayIntro": "Kirish animatsiyasini qayta ko‘rish"
+    },
+    "about": {
+      "title": "FileMaster Pro haqida",
+      "subtitle": "Fayllar bilan kundalik ishlashni tartibli va qulay qiladigan zamonaviy platforma asosi.",
+      "body1": "FileMaster Pro oddiy konvertor sifatida emas, balki hujjatlar, rasmlar, vektor grafikalar va arxivlar uchun yagona ish maydoni sifatida loyihalashtirilgan.",
+      "body2": "Platformaning 1-bosqichida modulli frontend arxitekturasi, uch tilli tizim, qorong‘i va yorug‘ mavzular hamda FastAPI backendga tayyor xizmat qatlami yaratildi.",
+      "roadmapTitle": "Keyingi bosqichlar",
+      "roadmap": [
+        "1-bosqich: Dizayn tizimi, navigatsiya, loading va asosiy sahifalar (tayyor)",
+        "2-bosqich: Universal konvertor va fayl ko‘ruvchi",
+        "3-bosqich: Rasm studiyasi, fon olib tashlash va tiklash",
+        "4-bosqich: PDF, SVG, OCR va arxiv modullari",
+        "5-bosqich: FastAPI backend, autentifikatsiya va Telegram bot"
+      ]
+    },
+    "help": {
+      "title": "Yordam markazi",
+      "subtitle": "Platforma bo‘yicha qo‘llanma, xavfsizlik eslatmalari va tizim holat namunalari.",
+      "errorShowcaseTitle": "Xatolik va bo‘sh holat namunalari",
+      "errorShowcaseDesc": "Interfeysda tayyorlangan barcha holatlarni quyidagi tugmalar orqali ko‘rib chiqishingiz mumkin.",
+      "states": {
+        "empty": "Bo‘sh holat",
+        "noResults": "Qidiruv natijasi yo‘q",
+        "network": "Tarmoq xatosi",
+        "server": "500 Server xatosi",
+        "unsupported": "Qo‘llab-quvvatlanmaydigan fayl",
+        "uploadFailed": "Yuklash amalga oshmadi",
+        "sessionExpired": "Sessiya muddati tugadi"
+      }
+    },
+    "legal": {
+      "privacyTitle": "Maxfiylik siyosati",
+      "privacyBody": "Hozirgi 1-bosqich frontend versiyasida siz tanlagan fayllar brauzeringizdan tashqariga yuborilmaydi. Til va mavzu kabi interfeys sozlamalari faqat lokal xotirada (localStorage) saqlanadi. Haqiqiy backend ulanganda maxfiylik va avtomatik fayl o‘chirish siyosati server qoidalariga muvofiq yangilanadi.",
+      "termsTitle": "Foydalanish shartlari",
+      "termsBody": "Ushbu platforma hozirda ishlab chiqish bosqichida (1-qism frontend asosi). Rejalashtirilgan modullar bosqichma-bosqich ishga tushiriladi. Haqiqiy to‘lov va ma'lumotlarni qayta ishlash xizmatlari hali faollashtirilmagan.",
+      "contactTitle": "Bog‘lanish",
+      "contactBody": "Savol yoki takliflaringiz bo‘lsa, quyidagi shakl orqali xabar yuboring (demo rejim — xabar serverga yuborilmaydi).",
+      "contactName": "Ism",
+      "contactEmail": "Elektron pochta",
+      "contactMessage": "Xabar matni",
+      "contactSend": "Xabar yuborish",
+      "contactSent": "Xabar tekshirildi (demo rejim — backend ulanmagan)"
+    }
+  },
+  "errors": {
+    "notFoundTitle": "Sahifa topilmadi (404)",
+    "notFoundDesc": "Siz qidirgan sahifa mavjud emas yoki ko‘chirilgan.",
+    "serverTitle": "Serverda xatolik yuz berdi (500)",
+    "serverDesc": "So‘rovni bajarishda kutilmagan xatolik yuz berdi. Birozdan so‘ng qayta urinib ko‘ring.",
+    "networkTitle": "Internet aloqasi uzildi",
+    "networkDesc": "Tarmoq ulanishingizni tekshiring va qaytadan urinib ko‘ring.",
+    "emptyTitle": "Bu yerda hozircha ma'lumot yo‘q",
+    "emptyDesc": "Yangi fayl yoki element qo‘shilgach shu yerda paydo bo‘ladi.",
+    "noSearchTitle": "Qidiruv bo‘yicha natija topilmadi",
+    "noSearchDesc": "Boshqa kalit so‘z yoki format nomini yozib ko‘ring.",
+    "unsupportedTitle": "Bu fayl formati qo‘llab-quvvatlanmaydi",
+    "unsupportedDesc": "Iltimos, tanlangan modul ro‘yxatidagi formatlardan birini yuklang.",
+    "uploadFailedTitle": "Faylni yuklab bo‘lmadi",
+    "uploadFailedDesc": "Yuklash jarayoni to‘xtatildi. Faylni qayta tanlab urinib ko‘ring.",
+    "sessionExpiredTitle": "Sessiya muddati tugadi",
+    "sessionExpiredDesc": "Davom etish uchun qaytadan tizimga kiring."
+  },
+  "searchModal": {
+    "hintNavigate": "Tanlash",
+    "hintOpen": "Ochish",
+    "hintClose": "Yopish",
+    "categories": "Vositalar",
+    "noMatch": "Mos vosita topilmadi"
+  }
+}

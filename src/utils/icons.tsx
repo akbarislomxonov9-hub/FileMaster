@@ -1,0 +1,60 @@
+import {
+  Activity,
+  Archive,
+  ArrowLeftRight,
+  Clock,
+  Eye,
+  FileText,
+  FolderOpen,
+  Grid3X3,
+  HelpCircle,
+  Image,
+  Layers,
+  LayoutDashboard,
+  Maximize2,
+  Minimize2,
+  PenTool,
+  Pipette,
+  ScanText,
+  Scissors,
+  SearchCode,
+  Settings,
+  Star,
+  Tags,
+  Type,
+  Wand2,
+  type LucideProps,
+} from 'lucide-react';
+import type { ComponentType } from 'react';
+
+const ICON_MAP: Record<string, ComponentType<LucideProps>> = {
+  ArrowLeftRight,
+  Eye,
+  Image,
+  Scissors,
+  Maximize2,
+  Wand2,
+  FileText,
+  PenTool,
+  Pipette,
+  ScanText,
+  Archive,
+  SearchCode,
+  Tags,
+  Type,
+  Layers,
+  Minimize2,
+  LayoutDashboard,
+  Grid3X3,
+  FolderOpen,
+  Activity,
+  Star,
+  Clock,
+  Settings,
+  HelpCircle,
+};
+
+export function DynamicIcon({ name, ...props }: { name: string } & LucideProps) {
+  const IconComponent = ICON_MAP[name] || Grid3X3;
+  return <IconComponent {...props} />;
+}

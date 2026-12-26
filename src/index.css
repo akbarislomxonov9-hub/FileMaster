@@ -1,0 +1,191 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Light Mode Tokens */
+  --bg-primary: #F6F8FC;
+  --bg-secondary: #EEF1F7;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F9FAFD;
+  --border-subtle: #E6EAF2;
+  --border-strong: #D3DAE8;
+  --accent-primary: #7057F5;
+  --accent-primary-hover: #5E45E6;
+  --accent-secondary: #0EA5E9;
+  --text-primary: #171B2B;
+  --text-secondary: #68738A;
+  --text-muted: #7C879E;
+  --status-success: #18A979;
+  --status-warning: #D98A16;
+  --status-error: #DF425C;
+  --header-bg: rgba(246, 248, 252, 0.82);
+  --shadow-card: 0 1px 2px rgba(23, 27, 43, 0.04), 0 8px 24px rgba(23, 27, 43, 0.04);
+  --shadow-hover: 0 10px 30px rgba(112, 87, 245, 0.12);
+  --skeleton-base: #E8ECF4;
+  --skeleton-shine: #F4F6FA;
+}
+
+.dark {
+  /* Dark Mode Tokens */
+  --bg-primary: #090B12;
+  --bg-secondary: #101522;
+  --bg-card: #151C2B;
+  --bg-card-hover: #1A2234;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --accent-primary: #7965FF;
+  --accent-primary-hover: #8C7BFF;
+  --accent-secondary: #35C8FF;
+  --text-primary: #F5F7FF;
+  --text-secondary: #9AA5BA;
+  --text-muted: #7A869F;
+  --status-success: #30D69A;
+  --status-warning: #FFB84D;
+  --status-error: #FF647C;
+  --header-bg: rgba(9, 11, 18, 0.78);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 14px 36px rgba(121, 101, 255, 0.18);
+  --skeleton-base: #161E2F;
+  --skeleton-shine: #202B42;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1), color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shimmer animation for skeletons */
+@keyframes fm-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.fm-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--skeleton-base);
+}
+
+.fm-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--skeleton-shine) 50%,
+    transparent 100%
+  );
+  animation: fm-shimmer 1.5s infinite;
+}
+
+/* Logo sweep shimmer used in Intro */
+@keyframes fm-logo-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.fm-logo-sweep {
+  animation: fm-logo-sweep 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(154, 165, 186, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(154, 165, 186, 0.45);
+}
+
+/* Reduced Motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .fm-skeleton::after,
+  .fm-logo-sweep {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.fm-reduce-motion *,
+.fm-reduce-motion *::before,
+.fm-reduce-motion *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}
+
+/* Focus visible ring */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+@keyframes fm-page-fade {
+  from {
+    opacity: 0.01;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in.fade-in {
+  animation: fm-page-fade 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}

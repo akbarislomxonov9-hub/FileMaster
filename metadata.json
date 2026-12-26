@@ -1,0 +1,6 @@
+{
+  "name": "FileMaster Pro",
+  "description": "Everything you need for your files — convert, edit, restore, organize, and manage files in one modern workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
